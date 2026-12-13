@@ -749,5 +749,7 @@
 "2026-12-10";"confirmed";"Click Outil";"";"private_company";"";"['Nom, prénom', 'Adresse email', 'Date de naissance', 'Informations de commandes']";"";"['https://bonjourlafuite.eu.org/img/click-outil.jpeg']"
 "2026-12-10";"confirmed";"Hey";"";"private_company";"";"['Nom, prénom', 'Adresse postale', 'Adresse email', 'Numéro de téléphone', 'Numéro de sécurité sociale', 'Date de naissance', 'Numéro de carte d’identité', 'Numéro de client', 'Numéro de TVA']";"True";"['https://bonjourlafuite.eu.org/img/hey.png']"
 "2026-12-10";"confirmed";"SNIPES";"";"private_company";"";"['Nom, prénom', 'Adresse postale', 'Adresse email', 'Numéro de téléphone', 'Factures', 'Mode de paiement']";"";"['https://bonjourlafuite.eu.org/img/snipes.png']"
+"2026-12-10";"confirmed";"You Vape";"";"private_company";"";"['Nom, prénom', 'Adresse postale', 'Adresse email', 'Numéro de téléphone', 'Date de naissance', 'Informations de commandes']";"";"['https://bonjourlafuite.eu.org/img/you-vape.png']"
 "2026-12-12";"confirmed";"9gag";"";"private_company";"";"['Nom, prénom', 'Adresse email', 'Date de naissance']";"";"['https://bonjourlafuite.eu.org/img/9gag.png']"
 "2026-12-12";"confirmed";"Direction Générale du Trésor";"";"private_company";"";"";"";"['https://bonjourlafuite.eu.org/img/direction-generale-tresor.png']"
+"2026-12-13";"confirmed";"Coopérative U";"Bazaarvoice";"private_company";"";"['Nom, prénom', 'Adresse email', 'Code postal', 'Achats réalisés', 'Montant de la commande']";"";"['https://bonjourlafuite.eu.org/img/cooperative-u.png']"
